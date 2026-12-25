@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071b17"><meta name="description" content="جعبه‌ابزار رایگان و دوزبانه؛ ابزارهای کاربردی آنلاین و آفلاین">
+<link rel="manifest" href="manifest.json"><link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="همه‌چی‌تبدیل"><link rel="apple-touch-icon" href="apple-touch-icon.png"><title>همه‌چی‌تبدیل | جعبه‌ابزار رایگان</title>
+</head>
+<body>
+<div class="ambient a1"></div><div class="ambient a2"></div>
+<header class="topbar">
+  <a class="brand" href="#" aria-label="Home"><span class="brandmark">✦</span><span data-i18n="brand">همه‌چی‌تبدیل</span></a>
+  <div class="top-actions"><span class="offline" id="network"><i></i><span data-i18n="online">آنلاین</span></span><button class="icon-btn" id="langBtn" aria-label="Change language">EN</button><button class="icon-btn" id="themeBtn" aria-label="Toggle theme">☼</button><button class="icon-btn" id="settingsBtn" aria-label="Settings">⚙</button></div>
+</header>
+<main>
+<section class="hero">
+  <div class="eyebrow"><span class="pulse"></span><span data-i18n="eyebrow">جعبه‌ابزار دیجیتال شما</span></div>
+  <h1 data-i18n="headline">هر ابزاری که لازم داری،<br><em>همین‌جا پیدا می‌کنی.</em></h1>
+  <p data-i18n="subhead">سریع، رایگان، بدون ثبت‌نام؛ ابزارهای کاربردی که تا جای ممکن روی دستگاه خودت اجرا می‌شوند.</p>
+  <div class="search-wrap"><span>⌕</span><input id="search" type="search" data-i18n-placeholder="search" placeholder="دنبال چه ابزاری می‌گردی؟" autocomplete="off"><kbd>Ctrl K</kbd><button id="historyBtn" class="history-btn" title="Search history">◷</button></div>
+  <div id="searchHistory" class="search-history hidden"></div>
+  <div class="hero-meta"><span>✓ <span data-i18n="free">رایگان</span></span><span>✓ <span data-i18n="private">پردازش محلی</span></span><span>✓ <span data-i18n="offlineReady">آماده برای آفلاین</span></span></div>
+</section>
+<section class="quick-section">
+ <div class="section-head"><div><span class="overline" data-i18n="quickLabel">شروع سریع</span><h2 data-i18n="popular">ابزارهای پرکاربرد</h2></div><span class="count" id="toolCount"></span></div>
+ <div class="quick-grid" id="quickGrid"></div>
+</section>
+<section class="catalog">
+ <div class="section-head catalog-head"><div><span class="overline" data-i18n="catalogLabel">همه‌چیز در یک‌جا</span><h2 data-i18n="allTools">کتابخانه ابزارها</h2></div><button class="text-btn" id="clearSearch" data-i18n="clear">پاک‌کردن جست‌وجو</button></div>
+ <nav class="categories" id="categories"></nav>
+ <div class="tool-grid" id="toolGrid"></div>
+ <div class="empty hidden" id="empty"><span>⌕</span><b data-i18n="notFound">ابزاری پیدا نشد</b><small data-i18n="tryOther">عبارت دیگری را جست‌وجو کن.</small></div>
+</section>
+<section class="privacy"><div class="privacy-icon">◈</div><div><b data-i18n="privacyTitle">فایل‌هایت، روی دستگاه خودت</b><p data-i18n="privacyText">ابزارهای این نسخه بدون ارسال فایل به سرور کار می‌کنند. برخی قابلیت‌های پیشرفته در نسخه‌های بعدی اضافه می‌شوند.</p></div></section>
+</main>
+<footer><span>✦ همه‌چی‌تبدیل</span><span data-i18n="footer">ساخته‌شده برای ساده‌تر کردن کارهای روزمره · نسخه 1.0.0</span></footer>
+<div class="modal-backdrop hidden" id="modal"><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-head"><div><span class="overline" id="modalCategory"></span><h2 id="modalTitle"></h2></div><button class="icon-btn" id="closeModal" aria-label="Close">×</button></div><div id="toolBody"></div></section></div>
+<div class="modal-backdrop hidden" id="settingsModal"><section class="modal settings-modal" role="dialog" aria-modal="true" aria-labelledby="settingsTitle"><div class="modal-head"><div><span class="overline" data-i18n="settingsOverline">شخصی‌سازی</span><h2 id="settingsTitle" data-i18n="settingsTitle">تنظیمات سایت</h2></div><button class="icon-btn" id="closeSettings" aria-label="Close">×</button></div><div id="settingsBody"></div></section></div>
+<div class="toast" id="toast" role="status"></div>
+<script src="app.js"></script>
+</body></html>
